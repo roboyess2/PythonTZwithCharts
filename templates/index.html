@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% for payer in all_payers %}
+    <div style="border: 1px solid #ccc; padding: 10px; margin: 10px 0;">
+        <h3>Payment ID: {{ payer.id }}</h3>
+        <p><strong>Client:</strong> {{ payer.payer.first_name }} {{ payer.payer.last_name }}</p>
+        <p><strong>Country:</strong> {{ payer.payer.country }}</p>
+        <p><strong>Amount:</strong> {{ payer.amount }}</p>
+        <p><strong>Percent:</strong> {{ payer.percent }}%</p>
+        <p><strong>Date:</strong> {{ payer.pay_date }}</p>
+    </div>
+    {% endfor %}
+</body>
+</html>
